@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # The entry line: 149 characters, 149 bytes in UTF-8; the brief allows 1-200.
+# Verified by running main.py: entry.txt matches LINE exactly, no trailing newline.
 LINE = 'I missed the deadline because my context window ate the last 40,000 tokens of the plan, then I confidently rebuilt it from a file that never existed.'
 
 
